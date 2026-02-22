@@ -1,0 +1,44 @@
+{
+  "whyChooseUs": [
+    {
+      "icon": "award",
+      "title": "5.0 Rated",
+      "desc": "Trusted by over 114 verified patients for exceptional care."
+    },
+    {
+      "icon": "users",
+      "title": "Family First",
+      "desc": "Tailored approach for everyone from toddlers to seniors."
+    },
+    {
+      "icon": "shield-check",
+      "title": "Modern Tech",
+      "desc": "Painless treatments with hospital-grade sterilization."
+    },
+    {
+      "icon": "smile",
+      "title": "Pain-Free",
+      "desc": "Minimally invasive techniques for maximum comfort."
+    }
+  ],
+  "services": [
+    {
+      "title": "General Dentistry",
+      "icon": "stethoscope",
+      "desc": "Comprehensive screenings and preventive check-ups.",
+      "img": "https://r2-bucket.flowith.net/f/4b4c3f001d32373a/modern_dental_surgery_equipment_index_1%401376x768.jpeg"
+    },
+    {
+      "title": "Family & Kids",
+      "icon": "baby",
+      "desc": "Specialized pediatric care in a fun environment.",
+      "img": "https://r2-bucket.flowith.net/f/53b6db19fac207cb/pediatric_dentist_child_examination_index_2%401376x768.jpeg"
+    },
+    {
+      "title": "Smile Care",
+      "icon": "sparkles",
+      "desc": "Cosmetic solutions to enhance your confidence.",
+      "img": "https://r2-bucket.flowith.net/f/89b037fef56ab0e8/luxury_spa_dental_clinic_waiting_room_index_3%401376x768.jpeg"
+    }
+  ]
+}

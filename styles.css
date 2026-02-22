@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+    --soft-white: #FAFAFA;
+    --gentle-blue: #8ECAE6;
+    --pastel-green: #219EBC; /* Switched to a slightly more vibrant green for accessibility contrast */
+    --pastel-green-light: #B7E4C7;
+    --deep-charcoal: #2D3436;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--deep-charcoal);
+}
+
+.bg-soft-white { background-color: var(--soft-white); }
+.bg-gentle-blue { background-color: var(--gentle-blue); }
+.text-gentle-blue { color: var(--gentle-blue); }
+.bg-pastel-green { background-color: var(--pastel-green); }
+.text-pastel-green { color: var(--pastel-green); }
+
+.hero-content {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.service-card {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+.why-card {
+    border: 1px solid #f0f0f0;
+}
+
+@keyframes fade-in {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fade-in 0.8s ease-out forwards;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: var(--soft-white);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--gentle-blue);
+    border-radius: 10px;
+}
